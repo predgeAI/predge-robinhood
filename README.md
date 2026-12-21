@@ -144,6 +144,8 @@ In this demo one key plays client, provider and validator; in production those a
 NETWORK=rh-mainnet node script/live-loop.mjs [wallet]
 ```
 
+**Old signing key.** The signals in `deploy/*/live-loop-*.json` (September 2026) were signed by Predge key `13fa3d18a369e6c7`. That key was revoked on 21 October 2026 (reason in the [key registry](https://api.predge.io/.well-known/predge-keys.json): Railway environment variable breach). The records are kept unchanged as history. A current verifier rejects them, so do not rely on their signatures.
+
 ## Portability notes — what changes moving from Arc/Rootstock to Robinhood Chain
 
 - **Fee model — standard EIP-1559, no legacy hack.** Unlike Rootstock (which forces legacy
